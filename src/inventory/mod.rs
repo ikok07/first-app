@@ -1,0 +1,8 @@
+pub mod products;
+
+pub const FLOOR_SPACE: i32 = 10000;
+pub const MANAGER: &str = "Ivan Inventory";
+
+fn talk_to_manager() {
+    println!("Hey, {MANAGER}, how's you coffee?");
+}

@@ -1,3 +1,3 @@
 fn main() {
-    println!("This is test binary!");
+    println!("This is another binary!");
 }
